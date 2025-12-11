@@ -5,10 +5,21 @@ import App from './App.jsx'
 import {Provider} from 'react-redux'
 import { store } from './Store.jsx'
 
-createRoot(document.getElementById('root')).render(
+// createRoot(document.getElementById('root')).render(
   
+//     <Provider store={store}>
+//     <App />
+//     </Provider>
+  
+// )
+
+
+root.render(
+  <React.StrictMode>
     <Provider store={store}>
-    <App />
+      <PersistGate loading={null} persistor={persistor}>
+        <App />
+      </PersistGate>
     </Provider>
-  
+  </React.StrictMode>
 )
