@@ -1,0 +1,46 @@
+.card1 {
+  background: #fff;
+  border-radius: 15px;
+  padding: 10px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.4);
+  text-align: center;
+  transition: 0.3s ease;
+  height: 50vh;
+}
+
+.card1:hover {
+  transform: translateY(-5px);
+}
+
+.card1 img {
+  width: 50%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.card1 h3 {
+  margin-top: 15px;
+  font-size: 20px;
+    color: #3E1C00;
+}
+
+.add-btn {
+  margin-top: 12px;
+  padding: 10px 18px;
+  background: #4B007D;
+  color: #D4AF37;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+
+@media (max-width: 768px) {
+  .card1 img {
+    width: 80%;
+    height: 150px;
+    object-fit: cover;
+  }
+}

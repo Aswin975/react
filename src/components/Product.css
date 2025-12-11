@@ -1,0 +1,8 @@
+.product-grid{
+    margin-top: 2rem;
+    padding: 10px 10px  10px 10px;
+    display: grid;
+    gap: 80px;
+    grid-template-columns: repeat(3, 410px);      
+    padding: 20px;
+}
